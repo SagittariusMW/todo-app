@@ -1,2 +1,2 @@
 # todo-app
-To do app in python
+Simple CLI based task management system in python
